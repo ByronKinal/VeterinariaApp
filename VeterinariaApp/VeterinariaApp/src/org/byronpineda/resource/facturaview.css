@@ -1,0 +1,439 @@
+/* Estilos generales para el AnchorPane */
+.root {
+    -fx-background-color: #f5e6d8; /* Color piel claro de fondo */
+    -fx-padding: 15px;
+    -fx-primary-color: #8B6B4A;    /* Marrón claro */
+    -fx-secondary-color: #E8C07D;  /* Dorado claro */
+    -fx-accent-color: #E57373;     /* Coral claro */
+    -fx-light-color: #FDF5E6;      /* Fondo blanco hueso */
+    -fx-medium-color: #E0D5C8;     /* Beige muy claro */
+    -fx-text-color: #5D4037;       /* Marrón texto */
+    -fx-background-color: -fx-light-color;
+
+}
+.auditoriaLabel {
+    -fx-text-fill: #5d4037; /* Color café oscuro */
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+ }
+/* Estilo para las etiquetas (Labels) */
+.label {
+    -fx-text-fill: #5d4037; /* Color café oscuro para el texto */
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+
+}
+
+/* Estilo para el botón Regresar */
+.regresarButton {
+    -fx-background-color: #d7ccc8; /* Color café claro */
+    -fx-text-fill: #5d4037;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 16px;
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-border-color: #a1887f;
+    -fx-border-width: 1px;
+}
+
+.regresarButton:hover {
+    -fx-background-color: #bcaaa4; /* Color café medio al pasar el ratón */
+    -fx-cursor: hand;
+}
+
+.regresarButton:pressed {
+    -fx-background-color: #8d6e63; /* Color café más oscuro al presionar */
+    -fx-text-fill: white;
+}
+
+/* Estilo para el botón Buscar (que faltaba en la imagen) */
+.buscarButton {
+    -fx-background-color: #d7ccc8; /* Color café claro */
+    -fx-text-fill: #5d4037;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 16px;
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-border-color: #a1887f;
+    -fx-border-width: 1px;
+}
+
+.buscarButton:hover {
+    -fx-background-color: #bcaaa4;
+    -fx-cursor: hand;
+}
+
+.buscarButton:pressed {
+    -fx-background-color: #8d6e63;
+    -fx-text-fill: white;
+}
+
+/* Estilo para los campos de texto (TextFields) */
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #bcaaa4;
+    -fx-border-radius: 2px;
+    -fx-padding: 5px;
+    
+}
+
+.text-field:focused {
+    -fx-border-color: #8d6e63;
+    -fx-border-width: 1.5px;
+}
+
+/* Estilo para el DatePicker */
+.date-picker {
+    -fx-background-color: #efebe9;
+    -fx-border-color: #bcaaa4;
+}
+
+.date-picker .arrow-button {
+    -fx-background-color: #d7ccc8;
+}
+
+.date-picker .arrow-button:hover {
+    -fx-background-color: #bcaaa4;
+}
+
+/* Estilo para la TableView */
+.table-view {
+    -fx-background-color: #efebe9;
+    -fx-border-color: #bcaaa4;
+    -fx-border-radius: 3px;
+        -fx-background-color: rgba(255, 255, 255, 0.4);
+    -fx-background-radius: 20;
+ 
+    -fx-border-color: rgba(209, 188, 167, 0.7), rgba(185, 163, 142, 0.4);
+    -fx-border-insets: 0, 2;
+    -fx-border-radius: 20, 18;
+    -fx-border-width: 1.5, 1;
+ 
+    -fx-border-color: #D1BCA7, #B9A38E;   
+    -fx-border-insets: 0, 3;             
+    -fx-border-radius: 16, 12; 
+    -fx-border-width: 2, 1.5;
+ 
+    -fx-padding: 5;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 16, 0.1, 0, 3);
+    -fx-font-smoothing-type: lcd;
+}
+
+.table-view .column-header {
+    -fx-background-color: #d7ccc8;
+    -fx-text-fill: #5d4037;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: #efebe9;
+}
+
+.colum {
+    -fx-font-size: 15px;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: #e6d5c3; /* Color piel alterno para filas */
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #bcaaa4;
+    -fx-text-fill: white;
+}
+
+/* Estilo para los botones que podrían estar en la TableView (si los hay) */
+.table-view .button {
+    -fx-background-color: #d7ccc8;
+    -fx-text-fill: #5d4037;
+    -fx-background-radius: 3px;
+}
+
+.table-view .button:hover {
+    -fx-background-color: #bcaaa4;
+}
+
+/* ===== ESTILOS PARA GRIDPANES ===== */
+
+/* Estilo base para GridPanes */
+.grid-pane {
+    -fx-background-color: #f5e6d8; /* Fondo piel claro */
+    -fx-padding: 15px;
+    -fx-hgap: 10px;
+    -fx-vgap: 10px;
+    -fx-border-color: #d7ccc8; /* Borde café claro */
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+}
+
+/* Estilo específico para el GridPane de formulario (2x7) */
+.form-grid {
+    -fx-background-color: #efebe9; /* Fondo un poco más claro */
+    -fx-border-color: #bcaaa4;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 5, 0, 0, 0);
+}
+
+/* Estilo específico para el GridPane de botones (8x1) */
+.buttons-grid {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 10px 0;
+}
+
+/* ===== ESTILOS PARA BOTONES ADICIONALES ===== */
+
+/* Estilo base para todos los botones */
+.button {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+
+/* Botones de navegación (<< y >>) */
+.nav-button {
+    -fx-background-color: #d7ccc8; /* Café claro */
+    -fx-text-fill: #5d4037; /* Café oscuro */
+    -fx-border-color: #a1887f;
+    -fx-border-width: 1px;
+}
+
+.nav-button:hover {
+    -fx-background-color: #bcaaa4; /* Café medio */
+}
+
+.nav-button:pressed {
+    -fx-background-color: #8d6e63; /* Café oscuro */
+    -fx-text-fill: white;
+}
+
+/* Botón Editar */
+.edit-button {
+    -fx-background-color: #ffe0b2; /* Café muy claro/naranja claro */
+    -fx-text-fill: #5d4037;
+    -fx-border-color: #ffcc80;
+    -fx-border-width: 1px;
+}
+
+.edit-button:hover {
+    -fx-background-color: #ffcc80; /* Naranja café claro */
+}
+
+.edit-button:pressed {
+    -fx-background-color: #ffa726; /* Naranja más intenso */
+    -fx-text-fill: #5d4037;
+}
+
+/* Botón Nuevo */
+.new-button {
+    -fx-background-color: #c8e6c9; /* Verde muy claro */
+    -fx-text-fill: #2e7d32; /* Verde oscuro */
+    -fx-border-color: #a5d6a7;
+    -fx-border-width: 1px;
+}
+
+.new-button:hover {
+    -fx-background-color: #a5d6a7; /* Verde claro */
+}
+
+.new-button:pressed {
+    -fx-background-color: #81c784; /* Verde medio */
+    -fx-text-fill: #1b5e20;
+}
+
+/* Botón Eliminar */
+.delete-button {
+    -fx-background-color: #ffcdd2; /* Rojo muy claro */
+    -fx-text-fill: #c62828; /* Rojo oscuro */
+    -fx-border-color: #ef9a9a;
+    -fx-border-width: 1px;
+}
+
+.delete-button:hover {
+    -fx-background-color: #ef9a9a; /* Rojo claro */
+}
+
+.delete-button:pressed {
+    -fx-background-color: #e57373; /* Rojo medio */
+    -fx-text-fill: #b71c1c;
+}
+
+/* ===== EFECTOS ESPECIALES ===== */
+
+.grid-pane {
+    -fx-background-color: rgba(255, 255, 255, 0.4);
+    -fx-background-radius: 20;
+ 
+    -fx-border-color: rgba(209, 188, 167, 0.7), rgba(185, 163, 142, 0.4);
+    -fx-border-insets: 0, 2;
+    -fx-border-radius: 20, 18;
+    -fx-border-width: 1.5, 1;
+ 
+    -fx-border-color: #D1BCA7, #B9A38E;   
+    -fx-border-insets: 0, 3;             
+    -fx-border-radius: 16, 12; 
+    -fx-border-width: 2, 1.5;
+ 
+    -fx-padding: 30;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 16, 0.1, 0, 3);
+    -fx-font-smoothing-type: lcd;
+}
+/* Efecto de sombra para los GridPanes al pasar el ratón */
+.grid-pane:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 8, 0, 0, 0); 
+}
+
+/* Transición suave para los efectos hover */
+.button, .text-field, .date-picker, .table-view {
+    -fx-transition: all 0.3s ease;
+}
+
+/* Estilo para los botones deshabilitados */
+.button:disabled {
+    -fx-opacity: 0.6;
+    -fx-background-color: #e0e0e0;
+    -fx-text-fill: #9e9e9e;
+}
+
+/* ========== RADIO BUTTON ========== */
+.radio-button {
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-text-fill: -fx-text-color;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+}
+
+.radio-button .dot {
+    -fx-background-radius: 10px;
+    -fx-padding: 5px;
+     -fx-border-color: white;
+         -fx-background-color: white;
+
+    -fx-border-radius: 10px;
+    -fx-border-width: 1.5px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 2, 0, 0, 1);
+}
+
+.radio-button:selected .dot {
+    -fx-background-color: #8d6e63;
+    -fx-border-color: -fx-secondary-color;
+    -fx-effect: innershadow(three-pass-box, rgba(0,0,0,0.1), 3, 0, 0, 1);
+}
+
+.radio-button:hover .dot {
+    -fx-border-color: -fx-secondary-color;
+    -fx-effect: dropshadow(three-pass-box, rgba(232,192,125,0.2), 3, 0, 0, 1);
+}
+
+.radio-button:focused .dot {
+    -fx-border-color: -fx-accent-color;
+}
+
+/* ========== SPINNER ========== */
+.spinner {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: -fx-medium-color;
+    -fx-border-radius: 6;
+    -fx-border-width: 1.5;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 3, 0, 0, 1);
+}
+
+.spinner .text-field {
+    -fx-background-color: transparent;
+    -fx-font-size: 14px;
+    -fx-text-fill: -fx-text-color;
+    -fx-padding: 6 10;
+}
+
+.spinner .increment-arrow-button, 
+.spinner .decrement-arrow-button {
+    -fx-background-color: -fx-light-color;
+    -fx-background-radius: 0 6 6 0;
+    -fx-border-color: transparent;
+}
+
+.spinner .increment-arrow-button:hover, 
+.spinner .decrement-arrow-button:hover {
+    -fx-background-color: #F0E6D2;
+}
+
+
+
+.spinner:focused {
+    -fx-border-color: -fx-secondary-color;
+    -fx-effect: dropshadow(three-pass-box, rgba(232,192,125,0.2), 5, 0, 0, 2);
+}
+
+/* ========== COMBO BOX ========== */
+.combo-box {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: -fx-medium-color;
+    -fx-border-radius: 6;
+    -fx-border-width: 1.5;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 3, 0, 0, 1);
+    -fx-cursor: hand;
+}
+
+.combo-box .list-cell {
+    -fx-font-size: 10px;
+    -fx-text-fill: -fx-text-color;
+    -fx-padding: 5;
+}
+
+.combo-box .arrow-button {
+    -fx-background-color: -fx-light-color;
+    -fx-background-radius: 0 6 6 0;
+}
+
+.combo-box .arrow {
+    -fx-background-color: -fx-primary-color;
+}
+
+.combo-box:hover {
+    -fx-border-color: -fx-secondary-color;
+}
+
+.combo-box:focused {
+    -fx-border-color: -fx-secondary-color;
+    -fx-effect: dropshadow(three-pass-box, rgba(232,192,125,0.2), 5, 0, 0, 2);
+}
+
+.combo-box .list-view {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: -fx-medium-color;
+    -fx-border-radius: 6;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 5, 0, 0, 2);
+}
+
+.combo-box .list-cell:filled:hover {
+    -fx-background-color: #F0E6D2;
+    -fx-text-fill: -fx-text-color;
+}
+
+.combo-box .list-cell:filled:selected {
+    -fx-background-color: -fx-secondary-color;
+
+}
+
+/* ========== EFECTOS DE TRANSICIÓN ========== */
+.radio-button, .spinner, .combo-box {
+    -fx-transition: all 0.2s ease-out;
+}
+
+@keyframes pulse {
+    0% { -fx-scale-x: 1; -fx-scale-y: 1; }
+    50% { -fx-scale-x: 1.02; -fx-scale-y: 1.02; }
+    100% { -fx-scale-x: 1; -fx-scale-y: 1; }
+}
+
+.radio-button:selected, 
+.combo-box:show, 
+.spinner .increment-arrow-button:pressed, 
+.spinner .decrement-arrow-button:pressed {
+    -fx-animation: pulse 0.3s;
+}

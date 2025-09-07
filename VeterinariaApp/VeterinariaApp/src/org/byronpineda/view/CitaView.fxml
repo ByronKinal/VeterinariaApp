@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="549.0" prefWidth="1350.0" styleClass="mainFxmlClass" stylesheets="@../resource/citaview.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.byronpineda.controller.CitaController">
+   <children>
+      <Label layoutX="604.0" layoutY="31.0" prefHeight="52.0" prefWidth="143.0" styleClass="auditoriaLabel" text="Citas">
+         <font>
+            <Font name="Arial Black" size="32.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="44.0" fitWidth="56.0" preserveRatio="true">
+               <image>
+                  <Image url="@../imagen/2764430.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Label>
+      <Button fx:id="btnRegresar" layoutX="1173.0" layoutY="28.0" mnemonicParsing="false" onAction="#btnRegresarActionEvent" styleClass="regresarButton" text="Regresar">
+         <graphic>
+            <ImageView fitHeight="40.0" fitWidth="40.0">
+               <image>
+                  <Image url="@../imagen/ada..png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <TableView fx:id="tablaCitas" layoutX="45.0" layoutY="193.0" prefHeight="368.0" prefWidth="700.0">
+         <columns>
+            <TableColumn fx:id="colID" prefWidth="75.0" styleClass="colum" text="ID" />
+            <TableColumn fx:id="colFechaCita" prefWidth="75.0" styleClass="colum" text="Fecha" />
+            <TableColumn fx:id="colHora" prefWidth="75.0" styleClass="colum" text="Hora" />
+            <TableColumn fx:id="colMotivo" prefWidth="75.0" styleClass="colum" text="Motivo" />
+            <TableColumn fx:id="colIDMascota" prefWidth="75.0" styleClass="colum" text="IDMascota" />
+            <TableColumn fx:id="colIDVeterinario" prefWidth="109.0" styleClass="colum" text="IDVeterinario" />
+            <TableColumn fx:id="colEstado" prefWidth="77.0" styleClass="colum" text="Estado" />
+         </columns>
+         <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+         </columnResizePolicy>
+      </TableView>
+      <GridPane layoutX="795.0" layoutY="193.0" prefHeight="368.0" prefWidth="513.0" styleClass="grid-pane">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="179.1999267578125" minWidth="0.0" prefWidth="129.4" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="360.0" minWidth="10.0" prefWidth="304.6" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="48.799999999999955" minHeight="0.0" prefHeight="18.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="48.79999999999998" minHeight="0.0" prefHeight="21.0" vgrow="SOMETIMES" />
+         </rowConstraints>
+         <children>
+            <Label styleClass="colum" text="IDMascota" GridPane.rowIndex="4" />
+            <TextField fx:id="txtMotivo" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label styleClass="colum" text="IDVeterinario" GridPane.rowIndex="5" />
+            <Label styleClass="colum" text="Motivo" GridPane.rowIndex="1" />
+            <Label styleClass="colum" text="Estado" GridPane.rowIndex="6" />
+            <Label styleClass="colum" text="Fecha" GridPane.rowIndex="2" />
+            <Label styleClass="colum" text="ID" />
+            <TextField fx:id="txtId" disable="true" prefHeight="25.0" prefWidth="153.0" GridPane.columnIndex="1" />
+            <TextField fx:id="txtHora" prefHeight="20.0" prefWidth="321.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <Label styleClass="colum" text="Hora" GridPane.rowIndex="3" />
+            <DatePicker fx:id="dpFecha" prefHeight="31.0" prefWidth="323.0" styleClass="date-picker" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <ComboBox fx:id="cbxMascota" prefHeight="28.0" prefWidth="321.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+            <ComboBox fx:id="cbxVeterinario" prefHeight="23.0" prefWidth="305.0" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+            <HBox prefHeight="25.0" prefWidth="297.0" spacing="20.0" GridPane.columnIndex="1" GridPane.rowIndex="6">
+               <children>
+                  <RadioButton fx:id="rbPendiente" mnemonicParsing="false" prefHeight="22.0" prefWidth="89.0" text="Pendiencte">
+                     <toggleGroup>
+                        <ToggleGroup fx:id="estadoCita" />
+                     </toggleGroup>
+                     <font>
+                        <Font size="9.0" />
+                     </font>
+                  </RadioButton>
+                  <RadioButton fx:id="rbConfirmada" mnemonicParsing="false" text="Confirmada" toggleGroup="$estadoCita" />
+                  <RadioButton fx:id="rbCancelada" mnemonicParsing="false" prefHeight="22.0" prefWidth="84.0" text="Cancelada" toggleGroup="$estadoCita" />
+               </children>
+            </HBox>
+         </children>
+      </GridPane>
+      <GridPane layoutX="45.0" layoutY="576.0" prefHeight="30.0" prefWidth="700.0">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="105.0" minWidth="10.0" prefWidth="82.8" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="86.20001220703125" minWidth="10.0" prefWidth="45.0" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="95.20001220703125" minWidth="10.0" prefWidth="90.39996337890625" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="178.19998779296876" minWidth="10.0" prefWidth="174.19998779296876" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="166.99996337890622" minWidth="10.0" prefWidth="102.20001220703125" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="140.80002441406253" minWidth="10.0" prefWidth="100.99998779296874" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="125.39999999999998" minWidth="10.0" prefWidth="90.00004882812505" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+         </rowConstraints>
+         <children>
+            <Button fx:id="btnSiguiente" mnemonicParsing="false" onAction="#btnSiguienteAccion" prefHeight="35.0" prefWidth="90.0" styleClass="nav-button" text="&gt;&gt;" GridPane.columnIndex="2" />
+            <Button fx:id="btnEditar" mnemonicParsing="false" onAction="#cambiarEdicionCitas" prefHeight="35.0" prefWidth="90.0" styleClass="edit-button" text="Editar" GridPane.columnIndex="4" />
+            <Button fx:id="btnNuevo" mnemonicParsing="false" onAction="#cambiarNuevoCita" prefHeight="35.0" prefWidth="90.0" styleClass="new-button" text="Nuevo" GridPane.columnIndex="5" />
+            <Button fx:id="btnEliminar" mnemonicParsing="false" onAction="#cambiarCancelarEliminar" prefHeight="35.0" prefWidth="90.0" styleClass="delete-button" text="Eliminar" GridPane.columnIndex="6" />
+            <Button fx:id="btnAtras" mnemonicParsing="false" onAction="#btnAnteriorAccion" prefHeight="35.0" prefWidth="90.0" styleClass="nav-button" text="&lt;&lt;" />
+         </children>
+      </GridPane>
+      <TextField fx:id="txtBuscar" layoutX="45.0" layoutY="136.0" prefHeight="36.0" prefWidth="305.0" promptText="buscar por nombre" />
+      <Button fx:id="btnBuscar" layoutX="364.0" layoutY="136.0" mnemonicParsing="false" onAction="#btnBuscarPorNombre" styleClass="buscarButton" text="Buscar" />
+   </children>
+</AnchorPane>

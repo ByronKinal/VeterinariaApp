@@ -1,0 +1,28 @@
+<component name="libraryTable">
+  <library name="lib">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/VeterinariaApp/VeterinariaApp/dist/lib/javafx.fxml.jar!/" />
+      <root url="jar://$PROJECT_DIR$/VeterinariaApp/VeterinariaApp/dist/lib/javafx.graphics.jar!/" />
+      <root url="jar://$PROJECT_DIR$/VeterinariaApp/VeterinariaApp/dist/lib/javafx-swt.jar!/" />
+      <root url="jar://$PROJECT_DIR$/VeterinariaApp/VeterinariaApp/dist/lib/javafx.controls.jar!/" />
+      <root url="jar://$PROJECT_DIR$/VeterinariaApp/VeterinariaApp/dist/lib/mysql-connector-java-5.1.47-bin.jar!/" />
+      <root url="jar://$PROJECT_DIR$/VeterinariaApp/VeterinariaApp/dist/lib/javafx.media.jar!/" />
+      <root url="jar://$PROJECT_DIR$/VeterinariaApp/VeterinariaApp/dist/lib/javafx.base.jar!/" />
+      <root url="jar://$PROJECT_DIR$/VeterinariaApp/VeterinariaApp/dist/lib/javafx.swing.jar!/" />
+      <root url="jar://$PROJECT_DIR$/VeterinariaApp/VeterinariaApp/dist/lib/javafx.web.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../../librerias para reportes v6.21/commons-collections-3.2.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../../librerias para reportes v6.21/commons-collections4-4.5.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../../librerias para reportes v6.21/commons-digester-2.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../../librerias para reportes v6.21/commons-logging-1.1.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../../librerias para reportes v6.21/core-3.3.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../../librerias para reportes v6.21/jasperreports-6.21.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../../librerias para reportes v6.21/jasperreports-fonts-6.21.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../../librerias para reportes v6.21/jasperreports-javaflow-6.21.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../../librerias para reportes v6.21/jfoenix-9.0.10.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../../librerias para reportes v6.21/openpdf-1.3.32.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+    <jarDirectory url="jar://$PROJECT_DIR$/../../../../../librerias para reportes v6.21/jasperreports-fonts-6.21.3.jar!/" recursive="false" />
+  </library>
+</component>
